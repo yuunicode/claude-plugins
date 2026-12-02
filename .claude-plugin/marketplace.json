@@ -1,0 +1,13 @@
+{
+  "name": "local-plugins",
+  "owner": {
+    "name": "jykoo"
+  },
+  "plugins": [
+    {
+      "name": "branch-tree",
+      "source": "./branch-tree",
+      "description": "Claude 데스크톱 채팅 옆 패널에 모든 브랜치의 커밋 그래프를 그린다(VS Code Git Graph 모양). 브랜치·태그는 아이콘으로 나오고 마우스를 올리면 이름이 보인다 — 집: 워크트리가 있는 브랜치, 브랜치 모양: 워크트리가 없는 브랜치, 채운 칸: 지금 체크아웃한 브랜치, 구름: 원격에도 있는 브랜치, 회색 태그: 태그."
+    }
+  ]
+}
