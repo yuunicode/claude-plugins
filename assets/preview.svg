@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans KR',sans-serif">
+<style>
+.tip{animation:tip 6s infinite}.cur{animation:cur 6s infinite}
+@keyframes tip{0%,22%{opacity:0}28%,62%{opacity:1}68%,100%{opacity:0}}
+@keyframes cur{0%{transform:translate(150px,70px)}22%,66%{transform:translate(0,0)}100%{transform:translate(150px,70px)}}
+</style>
+<rect width="760" height="300" rx="12" fill="#1f1f1e"/><rect x="0.5" y="0.5" width="759" height="299" rx="12" fill="none" stroke="#3a3a38"/>
+<text x="22" y="30" font-size="14" font-weight="600" fill="#f2f1ec">Git Graph</text>
+<g font-size="12" fill="#b8b6ae"><text x="22" y="56">Branches:</text><rect x="84" y="42" width="96" height="20" rx="5" fill="#2c2c2a" stroke="#454542"/><text x="94" y="56" fill="#e6e4dc">Show All ▾</text><text x="198" y="56">☑ Show Remote Branches</text><text x="362" y="56">↻ Refresh</text></g>
+<g fill="none" stroke-width="2" stroke-linecap="round">
+<path d="M22 78V228" stroke="#0085d9"/>
+<path d="M40 138V168C40 183 22 183 22 198" stroke="#d9008f"/>
+<path d="M40 138C40 123 22 123 22 108" stroke="#d9008f" stroke-opacity="0"/>
+<path d="M58 168V198C58 213 22 213 22 228" stroke="#00b509"/>
+</g>
+<circle cx="22" cy="78" r="6.5" fill="#1f1f1e" stroke="#0085d9" stroke-width="1.5"/><circle cx="22" cy="78" r="3" fill="#0085d9"/>
+<g transform="translate(82 69)"><rect width="40" height="18" rx="5" fill="#0085d9"/><g transform="translate(4 1)" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8 8 3.6l5 4.4"/><path d="M4.4 7.4V12h7.2V7.4"/></g><g transform="translate(20 1)" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.2h6.2a2.5 2.5 0 0 0 .4-5 3.5 3.5 0 0 0-6.8.9A2.1 2.1 0 0 0 5 12.2z"/></g></g>
+<text x="130" y="82.5" font-size="13" fill="#e6e4dc" font-weight="600">feat: 커밋을 누르면 바뀐 파일을 보여 준다</text>
+<text x="738" y="82.5" font-size="12" fill="#8f8d86" text-anchor="end">12-02 11:40</text>
+<circle cx="22" cy="108" r="4" fill="#0085d9"/>
+<text x="82" y="112.5" font-size="13" fill="#e6e4dc">fix: 좁은 패널에서는 날짜 칸을 접는다</text>
+<text x="738" y="112.5" font-size="12" fill="#8f8d86" text-anchor="end">12-02 10:12</text>
+<circle cx="40" cy="138" r="4" fill="#d9008f"/>
+<g transform="translate(82 129)"><rect width="24" height="18" rx="5" fill="#d9008f" fill-opacity="0.18"/><g transform="translate(4 1)" fill="none" stroke="#d9008f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8 8 3.6l5 4.4"/><path d="M4.4 7.4V12h7.2V7.4"/></g></g>
+<text x="114" y="142.5" font-size="13" fill="#e6e4dc">feat: 브랜치를 골라서 본다</text>
+<text x="738" y="142.5" font-size="12" fill="#8f8d86" text-anchor="end">12-01 17:03</text>
+<circle cx="58" cy="168" r="4" fill="#00b509"/>
+<g transform="translate(82 159)"><rect x="0.75" y="0.75" width="22.5" height="16.5" rx="5" fill="none" stroke="#00b509" stroke-opacity="0.6"/><g transform="translate(4 1)" fill="none" stroke="#00b509" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="4" r="1.3"/><circle cx="5" cy="12" r="1.3"/><circle cx="11" cy="6" r="1.3"/><path d="M5 5.3v5.4M11 7.3c0 2.2-6 1.2-6 2.4"/></g></g>
+<text x="114" y="172.5" font-size="13" fill="#e6e4dc">docs: 설치하는 법을 적는다</text>
+<text x="738" y="172.5" font-size="12" fill="#8f8d86" text-anchor="end">12-01 15:48</text>
+<circle cx="22" cy="198" r="4" fill="#0085d9"/>
+<g transform="translate(82 189)"><rect width="24" height="18" rx="5" fill="#808080" fill-opacity="0.18"/><g transform="translate(4 1)" fill="none" stroke="#808080" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3.4h4.6l5.2 5.2-4.2 4.2L3.4 7.6z"/><circle cx="5.6" cy="5.9" r="0.6"/></g></g>
+<text x="114" y="202.5" font-size="13" fill="#8f8d86">Merge branch 'feat/select'</text>
+<text x="738" y="202.5" font-size="12" fill="#8f8d86" text-anchor="end">12-01 09:30</text>
+<circle cx="22" cy="228" r="4" fill="#0085d9"/>
+<g transform="translate(82 219)"><rect x="0.75" y="0.75" width="22.5" height="16.5" rx="5" fill="none" stroke="#0085d9" stroke-opacity="0.6"/><g transform="translate(4 1)" fill="none" stroke="#0085d9" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.2h6.2a2.5 2.5 0 0 0 .4-5 3.5 3.5 0 0 0-6.8.9A2.1 2.1 0 0 0 5 12.2z"/></g></g>
+<text x="114" y="232.5" font-size="13" fill="#e6e4dc">첫 커밋</text>
+<text x="738" y="232.5" font-size="12" fill="#8f8d86" text-anchor="end">11-30 08:00</text>
+<g class="tip"><rect x="82" y="150" width="150" height="22" rx="4" fill="#d9008f"/><text x="92" y="165" font-size="12" fill="#fff">feat/branch-select</text></g>
+<g transform="translate(96 140)"><g class="cur"><path d="M0 0v15l4-3.6 2.6 6 2.4-1-2.6-5.9H12z" fill="#fff" stroke="#111" stroke-width="1"/></g></g>
+<text x="22" y="282" font-size="12" fill="#8f8d86">아이콘에 마우스를 올리면 브랜치 이름이 보입니다</text>
+</svg>
